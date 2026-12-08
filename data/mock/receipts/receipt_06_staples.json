@@ -1,0 +1,12 @@
+{
+  "simulated": true,
+  "date": "2026-11-16",
+  "vendor": "STAPLES CHENNAI",
+  "subtotal_rupees": 1500.0,
+  "gst_rupees": 270.0,
+  "total_rupees": 1770.0,
+  "tax_rate": 0.18,
+  "account_code": "5400",
+  "payment_mode": "CASH",
+  "narration": "Receipt from STAPLES CHENNAI (Thermal POS Rolls, A4 Paper & Pens)"
+}

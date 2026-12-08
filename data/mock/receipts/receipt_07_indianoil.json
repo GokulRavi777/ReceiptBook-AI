@@ -1,0 +1,12 @@
+{
+  "simulated": true,
+  "date": "2026-11-18",
+  "vendor": "INDIAN OIL",
+  "subtotal_rupees": 850.0,
+  "gst_rupees": 0.0,
+  "total_rupees": 850.0,
+  "tax_rate": 0.0,
+  "account_code": "5300",
+  "payment_mode": "CASH",
+  "narration": "Receipt from INDIAN OIL (Delivery Scooter Fuel)"
+}

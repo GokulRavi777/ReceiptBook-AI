@@ -1,0 +1,12 @@
+{
+  "simulated": true,
+  "date": "2026-11-10",
+  "vendor": "BALAJI ESPRESSO TECH",
+  "subtotal_rupees": 2500.0,
+  "gst_rupees": 450.0,
+  "total_rupees": 2950.0,
+  "tax_rate": 0.18,
+  "account_code": "5700",
+  "payment_mode": "BANK",
+  "narration": "Receipt from BALAJI ESPRESSO TECH (Boiler Gasket Replacement, Service Charge)"
+}

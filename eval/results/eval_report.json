@@ -1,0 +1,151 @@
+{
+  "simulated_disclaimer": "All LLM metrics in offline mode are produced with a simulated deterministic MockProvider (SEED=42), not live model performance.",
+  "ablation": [
+    {
+      "mode": "RULES_ONLY",
+      "simulated_llm": false,
+      "error_rate": 0.0,
+      "total_items": 80,
+      "posting_correctness_pct": 100.0,
+      "ledger_error_rate_pct": 0.0,
+      "auto_post_rate_pct": 100.0,
+      "review_rate_pct": 0.0,
+      "elapsed_seconds": 0.001
+    },
+    {
+      "mode": "LLM_ONLY",
+      "simulated_llm": true,
+      "error_rate": 0.1,
+      "total_items": 80,
+      "posting_correctness_pct": 87.5,
+      "ledger_error_rate_pct": 12.5,
+      "auto_post_rate_pct": 100.0,
+      "review_rate_pct": 0.0,
+      "elapsed_seconds": 0.006
+    },
+    {
+      "mode": "HYBRID",
+      "simulated_llm": true,
+      "error_rate": 0.1,
+      "total_items": 80,
+      "posting_correctness_pct": 100.0,
+      "ledger_error_rate_pct": 0.0,
+      "auto_post_rate_pct": 93.75,
+      "review_rate_pct": 6.25,
+      "elapsed_seconds": 0.048
+    }
+  ],
+  "error_rate_sweep": [
+    {
+      "mode": "LLM_ONLY",
+      "simulated_llm": true,
+      "error_rate": 0.0,
+      "total_items": 80,
+      "posting_correctness_pct": 100.0,
+      "ledger_error_rate_pct": 0.0,
+      "auto_post_rate_pct": 100.0,
+      "review_rate_pct": 0.0,
+      "elapsed_seconds": 0.005
+    },
+    {
+      "mode": "HYBRID",
+      "simulated_llm": true,
+      "error_rate": 0.0,
+      "total_items": 80,
+      "posting_correctness_pct": 100.0,
+      "ledger_error_rate_pct": 0.0,
+      "auto_post_rate_pct": 100.0,
+      "review_rate_pct": 0.0,
+      "elapsed_seconds": 0.041
+    },
+    {
+      "mode": "LLM_ONLY",
+      "simulated_llm": true,
+      "error_rate": 0.05,
+      "total_items": 80,
+      "posting_correctness_pct": 93.75,
+      "ledger_error_rate_pct": 6.25,
+      "auto_post_rate_pct": 100.0,
+      "review_rate_pct": 0.0,
+      "elapsed_seconds": 0.009
+    },
+    {
+      "mode": "HYBRID",
+      "simulated_llm": true,
+      "error_rate": 0.05,
+      "total_items": 80,
+      "posting_correctness_pct": 100.0,
+      "ledger_error_rate_pct": 0.0,
+      "auto_post_rate_pct": 96.25,
+      "review_rate_pct": 3.75,
+      "elapsed_seconds": 0.044
+    },
+    {
+      "mode": "LLM_ONLY",
+      "simulated_llm": true,
+      "error_rate": 0.1,
+      "total_items": 80,
+      "posting_correctness_pct": 87.5,
+      "ledger_error_rate_pct": 12.5,
+      "auto_post_rate_pct": 100.0,
+      "review_rate_pct": 0.0,
+      "elapsed_seconds": 0.004
+    },
+    {
+      "mode": "HYBRID",
+      "simulated_llm": true,
+      "error_rate": 0.1,
+      "total_items": 80,
+      "posting_correctness_pct": 100.0,
+      "ledger_error_rate_pct": 0.0,
+      "auto_post_rate_pct": 93.75,
+      "review_rate_pct": 6.25,
+      "elapsed_seconds": 0.042
+    },
+    {
+      "mode": "LLM_ONLY",
+      "simulated_llm": true,
+      "error_rate": 0.2,
+      "total_items": 80,
+      "posting_correctness_pct": 77.5,
+      "ledger_error_rate_pct": 22.5,
+      "auto_post_rate_pct": 100.0,
+      "review_rate_pct": 0.0,
+      "elapsed_seconds": 0.006
+    },
+    {
+      "mode": "HYBRID",
+      "simulated_llm": true,
+      "error_rate": 0.2,
+      "total_items": 80,
+      "posting_correctness_pct": 100.0,
+      "ledger_error_rate_pct": 0.0,
+      "auto_post_rate_pct": 81.25,
+      "review_rate_pct": 18.75,
+      "elapsed_seconds": 0.056
+    }
+  ],
+  "anomaly_metrics": {
+    "flagged_count": 18,
+    "precision_pct": 100.0,
+    "recall_pct": 75.0,
+    "f1_pct": 85.71
+  },
+  "forecast_backtest": {
+    "model_mape": 66.34,
+    "model_smape": 79.67,
+    "naive_mape": 112.39,
+    "naive_smape": 78.83
+  },
+  "ask_books_qa": {
+    "total_questions": 30,
+    "correct": 29,
+    "accuracy_pct": 96.67,
+    "traceability_pct": 100.0
+  },
+  "month_close_time": {
+    "manual_baseline_minutes": 376.7,
+    "hybrid_minutes": 2.8,
+    "speedup_factor": 134.5
+  }
+}

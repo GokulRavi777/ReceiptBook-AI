@@ -1,0 +1,12 @@
+{
+  "simulated": true,
+  "date": "2026-11-07",
+  "vendor": "ECOPACK INDIA",
+  "subtotal_rupees": 4000.0,
+  "gst_rupees": 720.0,
+  "total_rupees": 4720.0,
+  "tax_rate": 0.18,
+  "account_code": "5400",
+  "payment_mode": "BANK",
+  "narration": "Receipt from ECOPACK INDIA (Kraft Coffee Cups 1000pc, Paper Straws)"
+}

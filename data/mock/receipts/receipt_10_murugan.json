@@ -1,0 +1,12 @@
+{
+  "simulated": true,
+  "date": "2026-11-25",
+  "vendor": "SRI MURUGAN BAKERS",
+  "subtotal_rupees": 3200.0,
+  "gst_rupees": 160.0,
+  "total_rupees": 3360.0,
+  "tax_rate": 0.05,
+  "account_code": "5000",
+  "payment_mode": "CASH",
+  "narration": "Receipt from SRI MURUGAN BAKERS (Croissants & Brioche Buns)"
+}

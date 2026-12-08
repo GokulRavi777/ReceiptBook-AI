@@ -1,0 +1,12 @@
+{
+  "simulated": true,
+  "date": "2026-11-22",
+  "vendor": "ACT FIBERNET",
+  "subtotal_rupees": 1270.0,
+  "gst_rupees": 229.0,
+  "total_rupees": 1499.0,
+  "tax_rate": 0.18,
+  "account_code": "5200",
+  "payment_mode": "BANK",
+  "narration": "Receipt from ACT FIBERNET (Cafe Broadband Monthly)"
+}

@@ -1,0 +1,12 @@
+{
+  "simulated": true,
+  "date": "2026-11-14",
+  "vendor": "COORG COFFEE ROASTERS",
+  "subtotal_rupees": 26000.0,
+  "gst_rupees": 1300.0,
+  "total_rupees": 27300.0,
+  "tax_rate": 0.05,
+  "account_code": "5000",
+  "payment_mode": "BANK",
+  "narration": "Receipt from COORG COFFEE ROASTERS (Arabica Medium Roast 25kg)"
+}

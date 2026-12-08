@@ -1,0 +1,12 @@
+{
+  "simulated": true,
+  "date": "2026-11-12",
+  "vendor": "NILGIRIS FRESH",
+  "subtotal_rupees": 8000.0,
+  "gst_rupees": 400.0,
+  "total_rupees": 8400.0,
+  "tax_rate": 0.05,
+  "account_code": "5000",
+  "payment_mode": "BANK",
+  "narration": "Receipt from NILGIRIS FRESH (Fresh Produce & Herbs, Cheese & Cream)"
+}

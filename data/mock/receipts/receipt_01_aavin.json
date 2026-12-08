@@ -1,0 +1,12 @@
+{
+  "simulated": true,
+  "date": "2026-11-04",
+  "vendor": "AAVIN DAIRY",
+  "subtotal_rupees": 3600.0,
+  "gst_rupees": 180.0,
+  "total_rupees": 3780.0,
+  "tax_rate": 0.05,
+  "account_code": "5000",
+  "payment_mode": "CASH",
+  "narration": "Receipt from AAVIN DAIRY (Full Cream Milk 40L, Curd & Butter)"
+}

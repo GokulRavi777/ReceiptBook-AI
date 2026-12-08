@@ -1,0 +1,12 @@
+# ReceiptBooks AI — 5-Minute Live Demo Script
+
+1. **Command Center (`01_Command_Center`)**: Show KPIs for the 11 processed months (Dec 2025 – Oct 2026), revenue vs expense trend, expense mix, and the `MOCK LLM (SIMULATED)` badge.
+2. **Capture and Post (`02_Capture_and_Post`)**: Click **Load & Process Raw November 2026 Bank Statement**; inspect `AUTO_POSTED` vs `QUEUED` items with expandable rule results.
+3. **Error-Rate Simulation (`02_Capture_and_Post`)**: Raise the **Simulated LLM Error Rate (%)** slider to **15%** and click **Reprocess 15-Item Sample**; show the rules engine rejecting corrupted entries (unbalanced, bad account `9999`, future year) before they reach the ledger.
+4. **Approval Queue & Learning Loop (`03_Approval_Queue`)**: Edit one ambiguous item (e.g., `GANESH TRADERS` -> `5000 Raw Materials`), save & approve; reprocess a similar narration in Capture & Post to show it now auto-classifies with `0.95` confidence.
+5. **Reconciliation (`05_Reconciliation`)**: Run reconciliation for `2026-11`; inspect auto-matches, suggested matches (confirm/reject), suspected duplicates (ignore), and verify the **Bank Reconciliation Statement** difference is **₹0.00**.
+6. **Statements & Insights (`06_Statements_and_Ratios`, `07_Insights`)**: Verify `Assets = Liabilities + Equity` on the Balance Sheet, inspect ratios & break-even table, export Excel, then open Insights for the IsolationForest/IQR anomaly scatter plot and guarded CFO commentary.
+7. **Forecast & What-If (`08_Forecast_and_What_If`)**: Show the 90-day SARIMAX/ExponentialSmoothing cash forecast with 80%/95% intervals, set a **15-day supplier payment delay**, and compare Base vs Scenario in the delta table.
+8. **Ask Your Books (`09_Ask_Your_Books`)**: Click **"Why did profit change in 2026-10?"**, toggle **Show generated SQL**, and verify cited entry IDs. Then enter `DROP TABLE journal_entries;` and show it safely refused.
+9. **Period Close & Audit (`10_Period_Close_and_Audit`)**: Pass the close checklist for `2026-11`, post depreciation, lock the period (`CLOSED`), then click **Simulate Tamper** followed by **Verify Audit Chain** to show exact broken-row detection, and **Restore Tampered Row**.
+10. **Evaluation & Business Case (`11_Evaluation`, `12_Business_Case`)**: Show the ablation table (`RULES_ONLY` vs `LLM_ONLY` vs `HYBRID`), error-rate sweep chart (0% ledger error rate for `HYBRID`), 30-question QA accuracy, and Business Case break-even (~84 Starter users).

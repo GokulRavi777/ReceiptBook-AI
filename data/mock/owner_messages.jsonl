@@ -1,0 +1,220 @@
+{"txn_ref": "MSG-0151", "date": "2025-12-04", "text": "bought milk 513 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0152", "date": "2025-12-10", "text": "paid ramesh 322 cash for transport", "linked_bank_ref": null}
+{"txn_ref": "MSG-0153", "date": "2025-12-16", "text": "bought sugar and coffee filter 728 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0089", "date": "2025-12-17", "text": "paid act fibernet internet 1499", "linked_bank_ref": "BANK-0372"}
+{"txn_ref": "MSG-0062", "date": "2025-12-20", "text": "paid ecopack 4928 for packaging", "linked_bank_ref": "BANK-0380"}
+{"txn_ref": "MSG-0154", "date": "2025-12-22", "text": "paid courier 310 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0140", "date": "2025-12-24", "text": "paid ramesh 462 for transport", "linked_bank_ref": "BANK-0587"}
+{"txn_ref": "MSG-0002", "date": "2025-12-25", "text": "sent 7549 aavin ref", "linked_bank_ref": "BANK-0585"}
+{"txn_ref": "MSG-0003", "date": "2025-12-25", "text": "sent 21749 zenith ref", "linked_bank_ref": "BANK-0381"}
+{"txn_ref": "MSG-0049", "date": "2025-12-26", "text": "paid dunzo 602 for transport", "linked_bank_ref": "BANK-0588"}
+{"txn_ref": "MSG-0155", "date": "2025-12-28", "text": "bought tissue napkins 337 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0009", "date": "2025-12-30", "text": "sent 15831 nilgiris ref", "linked_bank_ref": "BANK-0591"}
+{"txn_ref": "MSG-0156", "date": "2026-01-03", "text": "paid plumber 939 cash for sink repair", "linked_bank_ref": null}
+{"txn_ref": "MSG-0044", "date": "2026-01-04", "text": "paid dunzo 833 for transport", "linked_bank_ref": "BANK-0594"}
+{"txn_ref": "MSG-0072", "date": "2026-01-06", "text": "paid ecopack 5309 for packaging", "linked_bank_ref": "BANK-0396"}
+{"txn_ref": "MSG-0048", "date": "2026-01-07", "text": "paid instagram ads 4373", "linked_bank_ref": "BANK-0392"}
+{"txn_ref": "MSG-0059", "date": "2026-01-07", "text": "paid porter 864 for transport", "linked_bank_ref": "BANK-0597"}
+{"txn_ref": "MSG-0157", "date": "2026-01-09", "text": "bought milk 599 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0121", "date": "2026-01-10", "text": "paid coorg coffee roasters 26920 for beans", "linked_bank_ref": "BANK-0390"}
+{"txn_ref": "MSG-0051", "date": "2026-01-11", "text": "paid tneb electricity bill 11922", "linked_bank_ref": "BANK-0388"}
+{"txn_ref": "MSG-0212", "date": "2026-01-11", "text": "paid tneb electricity bill 11922", "linked_bank_ref": "BANK-0388"}
+{"txn_ref": "MSG-0071", "date": "2026-01-14", "text": "paid ramesh 666 for transport", "linked_bank_ref": "BANK-0602"}
+{"txn_ref": "MSG-0036", "date": "2026-01-15", "text": "paid balaji espresso 3084 for repair", "linked_bank_ref": "BANK-0394"}
+{"txn_ref": "MSG-0158", "date": "2026-01-15", "text": "paid ramesh 422 cash for transport", "linked_bank_ref": null}
+{"txn_ref": "MSG-0039", "date": "2026-01-18", "text": "paid porter 597 for transport", "linked_bank_ref": "BANK-0604"}
+{"txn_ref": "MSG-0096", "date": "2026-01-20", "text": "paid ecopack 4445 for packaging", "linked_bank_ref": "BANK-0397"}
+{"txn_ref": "MSG-0083", "date": "2026-01-21", "text": "paid aavin dairy 7342 for milk", "linked_bank_ref": "BANK-0605"}
+{"txn_ref": "MSG-0126", "date": "2026-01-21", "text": "paid instagram ads 4277", "linked_bank_ref": "BANK-0393"}
+{"txn_ref": "MSG-0159", "date": "2026-01-21", "text": "bought sugar and coffee filter 416 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0132", "date": "2026-01-24", "text": "received 20220 from kavya for catering invoice", "linked_bank_ref": "BANK-0399"}
+{"txn_ref": "MSG-0160", "date": "2026-01-27", "text": "paid courier 180 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0099", "date": "2026-01-30", "text": "paid porter 720 for transport", "linked_bank_ref": "BANK-0613"}
+{"txn_ref": "MSG-0001", "date": "2026-02-01", "text": "sent 44999 lakshmi ref", "linked_bank_ref": "BANK-0400"}
+{"txn_ref": "MSG-0207", "date": "2026-02-01", "text": "sent 44999 lakshmi ref", "linked_bank_ref": "BANK-0400"}
+{"txn_ref": "MSG-0161", "date": "2026-02-02", "text": "bought tissue napkins 323 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0078", "date": "2026-02-04", "text": "paid porter 800 for transport", "linked_bank_ref": "BANK-0617"}
+{"txn_ref": "MSG-0102", "date": "2026-02-06", "text": "paid porter 470 for transport", "linked_bank_ref": "BANK-0618"}
+{"txn_ref": "MSG-0084", "date": "2026-02-07", "text": "paid instagram ads 4500", "linked_bank_ref": "BANK-0409"}
+{"txn_ref": "MSG-0137", "date": "2026-02-08", "text": "paid porter 870 for transport", "linked_bank_ref": "BANK-0619"}
+{"txn_ref": "MSG-0162", "date": "2026-02-08", "text": "paid plumber 533 cash for sink repair", "linked_bank_ref": null}
+{"txn_ref": "MSG-0060", "date": "2026-02-11", "text": "paid aavin dairy 7502 for milk", "linked_bank_ref": "BANK-0620"}
+{"txn_ref": "MSG-0108", "date": "2026-02-11", "text": "paid tneb electricity bill 12167", "linked_bank_ref": "BANK-0405"}
+{"txn_ref": "MSG-0143", "date": "2026-02-11", "text": "paid balaji espresso 4249 for repair", "linked_bank_ref": "BANK-0411"}
+{"txn_ref": "MSG-0213", "date": "2026-02-11", "text": "paal vangi 420 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0100", "date": "2026-02-12", "text": "received 25097 from zenith for catering invoice", "linked_bank_ref": "BANK-0416"}
+{"txn_ref": "MSG-0120", "date": "2026-02-13", "text": "paid porter 932 for transport", "linked_bank_ref": "BANK-0623"}
+{"txn_ref": "MSG-0163", "date": "2026-02-14", "text": "bought milk 377 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0164", "date": "2026-02-20", "text": "paid ramesh 298 cash for transport", "linked_bank_ref": null}
+{"txn_ref": "MSG-0107", "date": "2026-02-21", "text": "paid instagram ads 3330", "linked_bank_ref": "BANK-0410"}
+{"txn_ref": "MSG-0029", "date": "2026-02-25", "text": "paid porter 628 for transport", "linked_bank_ref": "BANK-0632"}
+{"txn_ref": "MSG-0074", "date": "2026-02-25", "text": "paid aavin dairy 7562 for milk", "linked_bank_ref": "BANK-0630"}
+{"txn_ref": "MSG-0021", "date": "2026-02-26", "text": "paid nilgiris 13139 for grocery", "linked_bank_ref": "BANK-0631"}
+{"txn_ref": "MSG-0165", "date": "2026-02-26", "text": "bought sugar and coffee filter 895 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0209", "date": "2026-02-26", "text": "paid nilgiris 13139 for grocery", "linked_bank_ref": "BANK-0631"}
+{"txn_ref": "MSG-0150", "date": "2026-02-27", "text": "paid dunzo 365 for transport", "linked_bank_ref": "BANK-0633"}
+{"txn_ref": "MSG-0136", "date": "2026-03-01", "text": "paid porter 401 for transport", "linked_bank_ref": "BANK-0634"}
+{"txn_ref": "MSG-0166", "date": "2026-03-04", "text": "paid courier 313 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0127", "date": "2026-03-05", "text": "paid coorg coffee roasters 26529 for beans", "linked_bank_ref": "BANK-0424"}
+{"txn_ref": "MSG-0135", "date": "2026-03-05", "text": "paid nilgiris 12021 for grocery", "linked_bank_ref": "BANK-0636"}
+{"txn_ref": "MSG-0042", "date": "2026-03-06", "text": "paid ecopack 5223 for packaging", "linked_bank_ref": "BANK-0430"}
+{"txn_ref": "MSG-0133", "date": "2026-03-07", "text": "paid instagram ads 3801", "linked_bank_ref": "BANK-0426"}
+{"txn_ref": "MSG-0050", "date": "2026-03-08", "text": "paid tneb electricity bill 9064", "linked_bank_ref": "BANK-0422"}
+{"txn_ref": "MSG-0167", "date": "2026-03-10", "text": "bought tissue napkins 441 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0103", "date": "2026-03-13", "text": "paid porter 648 for transport", "linked_bank_ref": "BANK-0643"}
+{"txn_ref": "MSG-0214", "date": "2026-03-15", "text": "ramesh auto 350rs kuduthen", "linked_bank_ref": null}
+{"txn_ref": "MSG-0168", "date": "2026-03-16", "text": "paid plumber 725 cash for sink repair", "linked_bank_ref": null}
+{"txn_ref": "MSG-0026", "date": "2026-03-18", "text": "paid dunzo 888 for transport", "linked_bank_ref": "BANK-0647"}
+{"txn_ref": "MSG-0086", "date": "2026-03-20", "text": "paid ecopack 5558 for packaging", "linked_bank_ref": "BANK-0431"}
+{"txn_ref": "MSG-0128", "date": "2026-03-20", "text": "paid dunzo 830 for transport", "linked_bank_ref": "BANK-0648"}
+{"txn_ref": "MSG-0073", "date": "2026-03-22", "text": "paid dunzo 707 for transport", "linked_bank_ref": "BANK-0649"}
+{"txn_ref": "MSG-0169", "date": "2026-03-22", "text": "bought milk 586 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0105", "date": "2026-03-25", "text": "paid aavin dairy 6907 for milk", "linked_bank_ref": "BANK-0650"}
+{"txn_ref": "MSG-0123", "date": "2026-03-25", "text": "received 26636 from orchid for catering invoice", "linked_bank_ref": "BANK-0433"}
+{"txn_ref": "MSG-0067", "date": "2026-03-27", "text": "paid dunzo 363 for transport", "linked_bank_ref": "BANK-0653"}
+{"txn_ref": "MSG-0170", "date": "2026-03-28", "text": "paid ramesh 419 cash for transport", "linked_bank_ref": null}
+{"txn_ref": "MSG-0007", "date": "2026-03-30", "text": "sent 8829 aavin ref", "linked_bank_ref": "BANK-0655"}
+{"txn_ref": "MSG-0035", "date": "2026-04-01", "text": "paid dunzo 563 for transport", "linked_bank_ref": "BANK-0657"}
+{"txn_ref": "MSG-0058", "date": "2026-04-02", "text": "paid nilgiris 12174 for grocery", "linked_bank_ref": "BANK-0656"}
+{"txn_ref": "MSG-0171", "date": "2026-04-03", "text": "bought sugar and coffee filter 600 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0020", "date": "2026-04-05", "text": "paid dunzo 635 for transport", "linked_bank_ref": "BANK-0659"}
+{"txn_ref": "MSG-0027", "date": "2026-04-06", "text": "paid ecopack 4241 for packaging", "linked_bank_ref": "BANK-0447"}
+{"txn_ref": "MSG-0033", "date": "2026-04-08", "text": "paid tneb electricity bill 11295", "linked_bank_ref": "BANK-0439"}
+{"txn_ref": "MSG-0101", "date": "2026-04-08", "text": "paid ramesh 748 for transport", "linked_bank_ref": "BANK-0662"}
+{"txn_ref": "MSG-0215", "date": "2026-04-08", "text": "eb bill 11200 kattiyachu", "linked_bank_ref": null}
+{"txn_ref": "MSG-0110", "date": "2026-04-09", "text": "paid nilgiris 17843 for grocery", "linked_bank_ref": "BANK-0661"}
+{"txn_ref": "MSG-0172", "date": "2026-04-09", "text": "paid courier 143 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0173", "date": "2026-04-15", "text": "bought tissue napkins 550 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0141", "date": "2026-04-16", "text": "paid balaji espresso 4404 for repair", "linked_bank_ref": "BANK-0445"}
+{"txn_ref": "MSG-0081", "date": "2026-04-17", "text": "paid dunzo 856 for transport", "linked_bank_ref": "BANK-0668"}
+{"txn_ref": "MSG-0055", "date": "2026-04-21", "text": "paid instagram ads 4660", "linked_bank_ref": "BANK-0444"}
+{"txn_ref": "MSG-0174", "date": "2026-04-21", "text": "paid plumber 593 cash for sink repair", "linked_bank_ref": null}
+{"txn_ref": "MSG-0043", "date": "2026-04-22", "text": "paid porter 660 for transport", "linked_bank_ref": "BANK-0672"}
+{"txn_ref": "MSG-0134", "date": "2026-04-23", "text": "paid nilgiris 14202 for grocery", "linked_bank_ref": "BANK-0671"}
+{"txn_ref": "MSG-0090", "date": "2026-04-25", "text": "received 18665 from orchid for catering invoice", "linked_bank_ref": "BANK-0449"}
+{"txn_ref": "MSG-0077", "date": "2026-04-26", "text": "paid porter 800 for transport", "linked_bank_ref": "BANK-0674"}
+{"txn_ref": "MSG-0175", "date": "2026-04-27", "text": "bought milk 554 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0112", "date": "2026-04-29", "text": "paid ramesh 940 for transport", "linked_bank_ref": "BANK-0677"}
+{"txn_ref": "MSG-0138", "date": "2026-05-01", "text": "paid ramesh 735 for transport", "linked_bank_ref": "BANK-0678"}
+{"txn_ref": "MSG-0095", "date": "2026-05-03", "text": "paid porter 508 for transport", "linked_bank_ref": "BANK-0679"}
+{"txn_ref": "MSG-0176", "date": "2026-05-03", "text": "paid ramesh 350 cash for transport", "linked_bank_ref": null}
+{"txn_ref": "MSG-0063", "date": "2026-05-06", "text": "paid ecopack 4406 for packaging", "linked_bank_ref": "BANK-0464"}
+{"txn_ref": "MSG-0065", "date": "2026-05-06", "text": "paid porter 561 for transport", "linked_bank_ref": "BANK-0682"}
+{"txn_ref": "MSG-0075", "date": "2026-05-07", "text": "paid nilgiris 15120 for grocery", "linked_bank_ref": "BANK-0681"}
+{"txn_ref": "MSG-0177", "date": "2026-05-09", "text": "bought sugar and coffee filter 502 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0178", "date": "2026-05-15", "text": "paid courier 287 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0080", "date": "2026-05-19", "text": "received 29628 from kavya for catering invoice", "linked_bank_ref": "BANK-0466"}
+{"txn_ref": "MSG-0124", "date": "2026-05-19", "text": "paid act fibernet internet 1499", "linked_bank_ref": "BANK-0457"}
+{"txn_ref": "MSG-0216", "date": "2026-05-20", "text": "sambalam advance 5k arjun", "linked_bank_ref": null}
+{"txn_ref": "MSG-0070", "date": "2026-05-21", "text": "paid nilgiris 12214 for grocery", "linked_bank_ref": "BANK-0691"}
+{"txn_ref": "MSG-0179", "date": "2026-05-21", "text": "bought tissue napkins 376 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0180", "date": "2026-05-27", "text": "paid plumber 454 cash for sink repair", "linked_bank_ref": null}
+{"txn_ref": "MSG-0031", "date": "2026-05-28", "text": "paid nilgiris 12379 for grocery", "linked_bank_ref": "BANK-0696"}
+{"txn_ref": "MSG-0210", "date": "2026-05-28", "text": "paid nilgiris 12379 for grocery", "linked_bank_ref": "BANK-0696"}
+{"txn_ref": "MSG-0047", "date": "2026-05-31", "text": "paid dunzo 458 for transport", "linked_bank_ref": "BANK-0699"}
+{"txn_ref": "MSG-0181", "date": "2026-06-02", "text": "bought milk 602 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0109", "date": "2026-06-03", "text": "paid aavin dairy 7857 for milk", "linked_bank_ref": "BANK-0700"}
+{"txn_ref": "MSG-0118", "date": "2026-06-03", "text": "paid rent 45000 to lakshmi properties", "linked_bank_ref": "BANK-0468"}
+{"txn_ref": "MSG-0122", "date": "2026-06-07", "text": "paid instagram ads 3165", "linked_bank_ref": "BANK-0477"}
+{"txn_ref": "MSG-0182", "date": "2026-06-08", "text": "paid ramesh 343 cash for transport", "linked_bank_ref": null}
+{"txn_ref": "MSG-0016", "date": "2026-06-10", "text": "paid dunzo 864 for transport", "linked_bank_ref": "BANK-0707"}
+{"txn_ref": "MSG-0057", "date": "2026-06-10", "text": "paid aavin dairy 7896 for milk", "linked_bank_ref": "BANK-0705"}
+{"txn_ref": "MSG-0094", "date": "2026-06-12", "text": "received 16488 from zenith for catering invoice", "linked_bank_ref": "BANK-0483"}
+{"txn_ref": "MSG-0104", "date": "2026-06-12", "text": "paid porter 483 for transport", "linked_bank_ref": "BANK-0708"}
+{"txn_ref": "MSG-0183", "date": "2026-06-14", "text": "bought sugar and coffee filter 479 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0004", "date": "2026-06-16", "text": "sent 803 porter ref", "linked_bank_ref": "BANK-0712"}
+{"txn_ref": "MSG-0142", "date": "2026-06-16", "text": "received 18026 from orchid for catering invoice", "linked_bank_ref": "BANK-0484"}
+{"txn_ref": "MSG-0184", "date": "2026-06-20", "text": "paid courier 380 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0061", "date": "2026-06-24", "text": "paid aavin dairy 7118 for milk", "linked_bank_ref": "BANK-0715"}
+{"txn_ref": "MSG-0146", "date": "2026-06-24", "text": "paid ramesh 417 for transport", "linked_bank_ref": "BANK-0717"}
+{"txn_ref": "MSG-0018", "date": "2026-06-25", "text": "paid nilgiris 16799 for grocery", "linked_bank_ref": "BANK-0716"}
+{"txn_ref": "MSG-0185", "date": "2026-06-26", "text": "bought tissue napkins 549 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0139", "date": "2026-07-02", "text": "paid nilgiris 17839 for grocery", "linked_bank_ref": "BANK-0721"}
+{"txn_ref": "MSG-0186", "date": "2026-07-02", "text": "paid plumber 900 cash for sink repair", "linked_bank_ref": null}
+{"txn_ref": "MSG-0217", "date": "2026-07-04", "text": "coffebeans 2.5k cash bought", "linked_bank_ref": null}
+{"txn_ref": "MSG-0125", "date": "2026-07-05", "text": "paid coorg coffee roasters 27372 for beans", "linked_bank_ref": "BANK-0492"}
+{"txn_ref": "MSG-0064", "date": "2026-07-06", "text": "paid ecopack 5571 for packaging", "linked_bank_ref": "BANK-0498"}
+{"txn_ref": "MSG-0187", "date": "2026-07-08", "text": "bought milk 387 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0113", "date": "2026-07-12", "text": "paid dunzo 436 for transport", "linked_bank_ref": "BANK-0729"}
+{"txn_ref": "MSG-0010", "date": "2026-07-14", "text": "sent 646 porter ref", "linked_bank_ref": "BANK-0732"}
+{"txn_ref": "MSG-0041", "date": "2026-07-14", "text": "received 29282 from kavya for catering invoice", "linked_bank_ref": "BANK-0501"}
+{"txn_ref": "MSG-0188", "date": "2026-07-14", "text": "paid ramesh 572 cash for transport", "linked_bank_ref": null}
+{"txn_ref": "MSG-0211", "date": "2026-07-14", "text": "received 29282 from kavya for catering invoice", "linked_bank_ref": "BANK-0501"}
+{"txn_ref": "MSG-0116", "date": "2026-07-16", "text": "paid act fibernet internet 1499", "linked_bank_ref": "BANK-0491"}
+{"txn_ref": "MSG-0068", "date": "2026-07-17", "text": "paid porter 871 for transport", "linked_bank_ref": "BANK-0733"}
+{"txn_ref": "MSG-0115", "date": "2026-07-19", "text": "paid porter 627 for transport", "linked_bank_ref": "BANK-0734"}
+{"txn_ref": "MSG-0189", "date": "2026-07-20", "text": "bought sugar and coffee filter 433 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0106", "date": "2026-07-22", "text": "paid ramesh 597 for transport", "linked_bank_ref": "BANK-0737"}
+{"txn_ref": "MSG-0017", "date": "2026-07-23", "text": "paid nilgiris 16113 for grocery", "linked_bank_ref": "BANK-0736"}
+{"txn_ref": "MSG-0052", "date": "2026-07-26", "text": "paid dunzo 453 for transport", "linked_bank_ref": "BANK-0739"}
+{"txn_ref": "MSG-0190", "date": "2026-07-26", "text": "paid courier 360 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0087", "date": "2026-07-29", "text": "paid ramesh 752 for transport", "linked_bank_ref": "BANK-0742"}
+{"txn_ref": "MSG-0034", "date": "2026-07-30", "text": "paid nilgiris 14814 for grocery", "linked_bank_ref": "BANK-0741"}
+{"txn_ref": "MSG-0191", "date": "2026-08-01", "text": "bought tissue napkins 283 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0092", "date": "2026-08-02", "text": "paid porter 570 for transport", "linked_bank_ref": "BANK-0744"}
+{"txn_ref": "MSG-0045", "date": "2026-08-03", "text": "paid rent 45000 to lakshmi properties", "linked_bank_ref": "BANK-0502"}
+{"txn_ref": "MSG-0117", "date": "2026-08-05", "text": "paid ramesh 463 for transport", "linked_bank_ref": "BANK-0747"}
+{"txn_ref": "MSG-0192", "date": "2026-08-07", "text": "paid plumber 571 cash for sink repair", "linked_bank_ref": null}
+{"txn_ref": "MSG-0069", "date": "2026-08-13", "text": "paid tneb electricity bill 10194", "linked_bank_ref": "BANK-0507"}
+{"txn_ref": "MSG-0193", "date": "2026-08-13", "text": "bought milk 540 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0114", "date": "2026-08-14", "text": "paid ramesh 944 for transport", "linked_bank_ref": "BANK-0753"}
+{"txn_ref": "MSG-0038", "date": "2026-08-16", "text": "received 23747 from kavya for catering invoice", "linked_bank_ref": "BANK-0517"}
+{"txn_ref": "MSG-0056", "date": "2026-08-19", "text": "paid aavin dairy 8563 for milk", "linked_bank_ref": "BANK-0755"}
+{"txn_ref": "MSG-0130", "date": "2026-08-19", "text": "paid ramesh 597 for transport", "linked_bank_ref": "BANK-0757"}
+{"txn_ref": "MSG-0194", "date": "2026-08-19", "text": "paid ramesh 398 cash for transport", "linked_bank_ref": null}
+{"txn_ref": "MSG-0088", "date": "2026-08-21", "text": "paid instagram ads 4307", "linked_bank_ref": "BANK-0512"}
+{"txn_ref": "MSG-0195", "date": "2026-08-25", "text": "bought sugar and coffee filter 871 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0149", "date": "2026-08-26", "text": "paid aavin dairy 7090 for milk", "linked_bank_ref": "BANK-0760"}
+{"txn_ref": "MSG-0098", "date": "2026-08-27", "text": "paid nilgiris 16828 for grocery", "linked_bank_ref": "BANK-0761"}
+{"txn_ref": "MSG-0148", "date": "2026-08-28", "text": "paid porter 622 for transport", "linked_bank_ref": "BANK-0763"}
+{"txn_ref": "MSG-0196", "date": "2026-08-31", "text": "paid courier 311 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0022", "date": "2026-09-02", "text": "paid dunzo 432 for transport", "linked_bank_ref": "BANK-0767"}
+{"txn_ref": "MSG-0012", "date": "2026-09-03", "text": "sent 891 dunzo ref", "linked_bank_ref": "BANK-0768"}
+{"txn_ref": "MSG-0085", "date": "2026-09-03", "text": "paid nilgiris 12900 for grocery", "linked_bank_ref": "BANK-0766"}
+{"txn_ref": "MSG-0197", "date": "2026-09-06", "text": "bought tissue napkins 505 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0147", "date": "2026-09-07", "text": "paid instagram ads 3858", "linked_bank_ref": "BANK-0528"}
+{"txn_ref": "MSG-0013", "date": "2026-09-09", "text": "paid dunzo 502 for transport", "linked_bank_ref": "BANK-0772"}
+{"txn_ref": "MSG-0054", "date": "2026-09-09", "text": "paid coorg coffee roasters 26617 for beans", "linked_bank_ref": "BANK-0526"}
+{"txn_ref": "MSG-0079", "date": "2026-09-09", "text": "paid aavin dairy 6525 for milk", "linked_bank_ref": "BANK-0770"}
+{"txn_ref": "MSG-0218", "date": "2026-09-10", "text": "shop vaadagai 45k neft", "linked_bank_ref": null}
+{"txn_ref": "MSG-0198", "date": "2026-09-12", "text": "paid plumber 931 cash for sink repair", "linked_bank_ref": null}
+{"txn_ref": "MSG-0030", "date": "2026-09-16", "text": "paid act fibernet internet 1499", "linked_bank_ref": "BANK-0525"}
+{"txn_ref": "MSG-0037", "date": "2026-09-16", "text": "paid ramesh 830 for transport", "linked_bank_ref": "BANK-0777"}
+{"txn_ref": "MSG-0199", "date": "2026-09-18", "text": "bought milk 517 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0040", "date": "2026-09-21", "text": "received 28420 from zenith for catering invoice", "linked_bank_ref": "BANK-0534"}
+{"txn_ref": "MSG-0093", "date": "2026-09-23", "text": "paid dunzo 631 for transport", "linked_bank_ref": "BANK-0782"}
+{"txn_ref": "MSG-0015", "date": "2026-09-24", "text": "paid nilgiris 16755 for grocery", "linked_bank_ref": "BANK-0781"}
+{"txn_ref": "MSG-0200", "date": "2026-09-24", "text": "paid ramesh 291 cash for transport", "linked_bank_ref": null}
+{"txn_ref": "MSG-0201", "date": "2026-09-30", "text": "bought sugar and coffee filter 679 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0024", "date": "2026-10-04", "text": "paid porter 851 for transport", "linked_bank_ref": "BANK-0789"}
+{"txn_ref": "MSG-0202", "date": "2026-10-06", "text": "paid courier 311 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0097", "date": "2026-10-07", "text": "paid instagram ads 4951", "linked_bank_ref": "BANK-0545"}
+{"txn_ref": "MSG-0145", "date": "2026-10-09", "text": "paid dunzo 929 for transport", "linked_bank_ref": "BANK-0793"}
+{"txn_ref": "MSG-0005", "date": "2026-10-11", "text": "sent 12172 nilgiris ref", "linked_bank_ref": "BANK-0791"}
+{"txn_ref": "MSG-0091", "date": "2026-10-11", "text": "paid dunzo 792 for transport", "linked_bank_ref": "BANK-0794"}
+{"txn_ref": "MSG-0203", "date": "2026-10-12", "text": "bought tissue napkins 519 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0053", "date": "2026-10-13", "text": "paid tneb electricity bill 9026", "linked_bank_ref": "BANK-0541"}
+{"txn_ref": "MSG-0014", "date": "2026-10-14", "text": "paid aavin dairy 7689 for milk", "linked_bank_ref": "BANK-0795"}
+{"txn_ref": "MSG-0082", "date": "2026-10-18", "text": "received 22731 from kavya for catering invoice", "linked_bank_ref": "BANK-0552"}
+{"txn_ref": "MSG-0204", "date": "2026-10-18", "text": "paid plumber 1111 cash for sink repair", "linked_bank_ref": null}
+{"txn_ref": "MSG-0066", "date": "2026-10-21", "text": "paid balaji espresso 2545 for repair", "linked_bank_ref": "BANK-0547"}
+{"txn_ref": "MSG-0008", "date": "2026-10-22", "text": "sent 3173 meta ref", "linked_bank_ref": "BANK-0546"}
+{"txn_ref": "MSG-0028", "date": "2026-10-22", "text": "paid nilgiris 12700 for grocery", "linked_bank_ref": "BANK-0801"}
+{"txn_ref": "MSG-0205", "date": "2026-10-24", "text": "bought milk 527 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0046", "date": "2026-10-25", "text": "paid porter 866 for transport", "linked_bank_ref": "BANK-0804"}
+{"txn_ref": "MSG-0206", "date": "2026-10-30", "text": "paid ramesh 566 cash for transport", "linked_bank_ref": null}
+{"txn_ref": "MSG-0119", "date": "2026-11-05", "text": "paid coorg coffee roasters 29044 for beans", "linked_bank_ref": "BANK-0560"}
+{"txn_ref": "MSG-0129", "date": "2026-11-05", "text": "paid nilgiris 14584 for grocery", "linked_bank_ref": "BANK-0811"}
+{"txn_ref": "MSG-0219", "date": "2026-11-05", "text": "paal dairy 480 cash", "linked_bank_ref": null}
+{"txn_ref": "MSG-0025", "date": "2026-11-06", "text": "paid ramesh 375 for transport", "linked_bank_ref": "BANK-0813"}
+{"txn_ref": "MSG-0011", "date": "2026-11-09", "text": "sent 940 ramesh ref", "linked_bank_ref": "BANK-0817"}
+{"txn_ref": "MSG-0208", "date": "2026-11-09", "text": "sent 940 ramesh ref", "linked_bank_ref": "BANK-0817"}
+{"txn_ref": "MSG-0032", "date": "2026-11-11", "text": "paid aavin dairy 6798 for milk", "linked_bank_ref": "BANK-0815"}
+{"txn_ref": "MSG-0220", "date": "2026-11-12", "text": "repair espresso 1.8k", "linked_bank_ref": null}
+{"txn_ref": "MSG-0019", "date": "2026-11-19", "text": "paid nilgiris 15555 for grocery", "linked_bank_ref": "BANK-0821"}
+{"txn_ref": "MSG-0076", "date": "2026-11-20", "text": "received 19415 from zenith for catering invoice", "linked_bank_ref": "BANK-0569"}
+{"txn_ref": "MSG-0006", "date": "2026-11-21", "text": "sent 408 porter ref", "linked_bank_ref": "BANK-0824"}
+{"txn_ref": "MSG-0111", "date": "2026-11-21", "text": "paid instagram ads 4051", "linked_bank_ref": "BANK-0563"}
+{"txn_ref": "MSG-0131", "date": "2026-11-25", "text": "paid aavin dairy 8030 for milk", "linked_bank_ref": "BANK-0825"}
+{"txn_ref": "MSG-0144", "date": "2026-11-26", "text": "paid nilgiris 16943 for grocery", "linked_bank_ref": "BANK-0826"}
+{"txn_ref": "MSG-0023", "date": "2026-11-27", "text": "paid dunzo 442 for transport", "linked_bank_ref": "BANK-0828"}

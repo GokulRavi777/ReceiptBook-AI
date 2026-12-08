@@ -1,0 +1,338 @@
+{
+  "duplicate_bank_lines": [
+    {
+      "txn_ref": "BANK-DUP-0830",
+      "duplicate_of": "BANK-0366",
+      "date": "2025-12-01"
+    },
+    {
+      "txn_ref": "BANK-DUP-0831",
+      "duplicate_of": "BANK-0385",
+      "date": "2026-01-28"
+    },
+    {
+      "txn_ref": "BANK-DUP-0832",
+      "duplicate_of": "BANK-0404",
+      "date": "2026-02-28"
+    },
+    {
+      "txn_ref": "BANK-DUP-0833",
+      "duplicate_of": "BANK-0423",
+      "date": "2026-03-17"
+    },
+    {
+      "txn_ref": "BANK-DUP-0834",
+      "duplicate_of": "BANK-0442",
+      "date": "2026-04-21"
+    },
+    {
+      "txn_ref": "BANK-DUP-0835",
+      "duplicate_of": "BANK-0461",
+      "date": "2026-05-21"
+    },
+    {
+      "txn_ref": "BANK-DUP-0836",
+      "duplicate_of": "BANK-0480",
+      "date": "2026-06-27"
+    },
+    {
+      "txn_ref": "BANK-DUP-0837",
+      "duplicate_of": "BANK-0499",
+      "date": "2026-07-20"
+    },
+    {
+      "txn_ref": "BANK-DUP-0838",
+      "duplicate_of": "BANK-0520",
+      "date": "2026-09-28"
+    },
+    {
+      "txn_ref": "BANK-DUP-0839",
+      "duplicate_of": "BANK-0539",
+      "date": "2026-10-28"
+    },
+    {
+      "txn_ref": "BANK-DUP-0840",
+      "duplicate_of": "BANK-0562",
+      "date": "2026-11-07"
+    },
+    {
+      "txn_ref": "BANK-DUP-0841",
+      "duplicate_of": "BANK-0582",
+      "date": "2025-12-17"
+    },
+    {
+      "txn_ref": "BANK-DUP-0842",
+      "duplicate_of": "BANK-0599",
+      "date": "2026-01-11"
+    },
+    {
+      "txn_ref": "BANK-DUP-0843",
+      "duplicate_of": "BANK-0616",
+      "date": "2026-02-05"
+    }
+  ],
+  "duplicate_messages": [
+    {
+      "txn_ref": "MSG-0207",
+      "duplicate_of": "MSG-0001"
+    },
+    {
+      "txn_ref": "MSG-0208",
+      "duplicate_of": "MSG-0011"
+    },
+    {
+      "txn_ref": "MSG-0209",
+      "duplicate_of": "MSG-0021"
+    },
+    {
+      "txn_ref": "MSG-0210",
+      "duplicate_of": "MSG-0031"
+    },
+    {
+      "txn_ref": "MSG-0211",
+      "duplicate_of": "MSG-0041"
+    },
+    {
+      "txn_ref": "MSG-0212",
+      "duplicate_of": "MSG-0051"
+    }
+  ],
+  "reconciliation_mismatches": [
+    {
+      "msg_ref": "MSG-0001",
+      "bank_ref": "BANK-0400",
+      "bank_date": "2026-02-02",
+      "msg_date": "2026-02-01"
+    },
+    {
+      "msg_ref": "MSG-0002",
+      "bank_ref": "BANK-0585",
+      "bank_date": "2025-12-24",
+      "msg_date": "2025-12-25"
+    },
+    {
+      "msg_ref": "MSG-0003",
+      "bank_ref": "BANK-0381",
+      "bank_date": "2025-12-26",
+      "msg_date": "2025-12-25"
+    },
+    {
+      "msg_ref": "MSG-0004",
+      "bank_ref": "BANK-0712",
+      "bank_date": "2026-06-17",
+      "msg_date": "2026-06-16"
+    },
+    {
+      "msg_ref": "MSG-0005",
+      "bank_ref": "BANK-0791",
+      "bank_date": "2026-10-08",
+      "msg_date": "2026-10-11"
+    },
+    {
+      "msg_ref": "MSG-0006",
+      "bank_ref": "BANK-0824",
+      "bank_date": "2026-11-22",
+      "msg_date": "2026-11-21"
+    },
+    {
+      "msg_ref": "MSG-0007",
+      "bank_ref": "BANK-0655",
+      "bank_date": "2026-04-01",
+      "msg_date": "2026-03-30"
+    },
+    {
+      "msg_ref": "MSG-0008",
+      "bank_ref": "BANK-0546",
+      "bank_date": "2026-10-21",
+      "msg_date": "2026-10-22"
+    },
+    {
+      "msg_ref": "MSG-0009",
+      "bank_ref": "BANK-0591",
+      "bank_date": "2026-01-01",
+      "msg_date": "2025-12-30"
+    },
+    {
+      "msg_ref": "MSG-0010",
+      "bank_ref": "BANK-0732",
+      "bank_date": "2026-07-15",
+      "msg_date": "2026-07-14"
+    },
+    {
+      "msg_ref": "MSG-0011",
+      "bank_ref": "BANK-0817",
+      "bank_date": "2026-11-11",
+      "msg_date": "2026-11-09"
+    },
+    {
+      "msg_ref": "MSG-0012",
+      "bank_ref": "BANK-0768",
+      "bank_date": "2026-09-04",
+      "msg_date": "2026-09-03"
+    }
+  ],
+  "outlier_expenses": [
+    {
+      "txn_ref": "BANK-OUT-0844",
+      "date": "2026-01-14",
+      "amount_paise": 7200000,
+      "account": "5000"
+    },
+    {
+      "txn_ref": "BANK-OUT-0845",
+      "date": "2026-02-19",
+      "amount_paise": 1250000,
+      "account": "5300"
+    },
+    {
+      "txn_ref": "BANK-OUT-0846",
+      "date": "2026-03-22",
+      "amount_paise": 5800000,
+      "account": "5400"
+    },
+    {
+      "txn_ref": "BANK-OUT-0847",
+      "date": "2026-04-11",
+      "amount_paise": 5400000,
+      "account": "5700"
+    },
+    {
+      "txn_ref": "BANK-OUT-0848",
+      "date": "2026-05-16",
+      "amount_paise": 4800000,
+      "account": "5600"
+    },
+    {
+      "txn_ref": "BANK-OUT-0849",
+      "date": "2026-06-23",
+      "amount_paise": 9600000,
+      "account": "5200"
+    },
+    {
+      "txn_ref": "BANK-OUT-0850",
+      "date": "2026-07-18",
+      "amount_paise": 980000,
+      "account": "5300"
+    },
+    {
+      "txn_ref": "BANK-OUT-0851",
+      "date": "2026-08-25",
+      "amount_paise": 14500000,
+      "account": "5000"
+    },
+    {
+      "txn_ref": "BANK-OUT-0852",
+      "date": "2026-09-12",
+      "amount_paise": 3200000,
+      "account": "5400"
+    },
+    {
+      "txn_ref": "BANK-OUT-0853",
+      "date": "2026-11-15",
+      "amount_paise": 1150000,
+      "account": "5300"
+    }
+  ],
+  "ambiguous_narrations": [
+    {
+      "txn_ref": "BANK-AMB-0854",
+      "date": "2026-01-20",
+      "narration": "UPI/DR/882311004/SURESH V/PYTM/MISC"
+    },
+    {
+      "txn_ref": "BANK-AMB-0855",
+      "date": "2026-02-14",
+      "narration": "NEFT/DR/KUMAR ENTERPRISES/REF991"
+    },
+    {
+      "txn_ref": "BANK-AMB-0856",
+      "date": "2026-03-09",
+      "narration": "POS/DR/CHQ CLEARANCE 4412"
+    },
+    {
+      "txn_ref": "BANK-AMB-0857",
+      "date": "2026-04-21",
+      "narration": "UPI/DR/773129001/RAVI K/GPAY/SETTLE"
+    },
+    {
+      "txn_ref": "BANK-AMB-0858",
+      "date": "2026-05-18",
+      "narration": "ATM CASH WDL CHENNAI ANNA NAGAR"
+    },
+    {
+      "txn_ref": "BANK-AMB-0859",
+      "date": "2026-06-27",
+      "narration": "UPI/DR/551920112/ANAND STORES/PYTM"
+    },
+    {
+      "txn_ref": "BANK-AMB-0860",
+      "date": "2026-07-11",
+      "narration": "IMPS/DR/901233/VENDOR PAYMENT"
+    },
+    {
+      "txn_ref": "BANK-AMB-0861",
+      "date": "2026-08-19",
+      "narration": "UPI/DR/441239901/SHARMA/PHONEPE"
+    },
+    {
+      "txn_ref": "BANK-AMB-0862",
+      "date": "2026-11-08",
+      "narration": "UPI/DR/661209331/GANESH TRADERS/PYTM"
+    },
+    {
+      "txn_ref": "BANK-AMB-0863",
+      "date": "2026-11-19",
+      "narration": "NEFT/DR/UNKNOWN PARTY/INV 772"
+    }
+  ],
+  "messy_typo_messages": [
+    {
+      "txn_ref": "MSG-0213",
+      "date": "2026-02-11",
+      "text": "paal vangi 420 cash",
+      "expected_account": "5000"
+    },
+    {
+      "txn_ref": "MSG-0214",
+      "date": "2026-03-15",
+      "text": "ramesh auto 350rs kuduthen",
+      "expected_account": "5300"
+    },
+    {
+      "txn_ref": "MSG-0215",
+      "date": "2026-04-08",
+      "text": "eb bill 11200 kattiyachu",
+      "expected_account": "5200"
+    },
+    {
+      "txn_ref": "MSG-0216",
+      "date": "2026-05-20",
+      "text": "sambalam advance 5k arjun",
+      "expected_account": "5500"
+    },
+    {
+      "txn_ref": "MSG-0217",
+      "date": "2026-07-04",
+      "text": "coffebeans 2.5k cash bought",
+      "expected_account": "5000"
+    },
+    {
+      "txn_ref": "MSG-0218",
+      "date": "2026-09-10",
+      "text": "shop vaadagai 45k neft",
+      "expected_account": "5100"
+    },
+    {
+      "txn_ref": "MSG-0219",
+      "date": "2026-11-05",
+      "text": "paal dairy 480 cash",
+      "expected_account": "5000"
+    },
+    {
+      "txn_ref": "MSG-0220",
+      "date": "2026-11-12",
+      "text": "repair espresso 1.8k",
+      "expected_account": "5700"
+    }
+  ]
+}
